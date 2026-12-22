@@ -1,0 +1,10 @@
+services:
+  target:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lab_php2app
+    ports:
+      - "80:80"
+      - "22:22"
+    restart: unless-stopped

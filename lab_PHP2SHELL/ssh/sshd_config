@@ -1,0 +1,17 @@
+Port 22
+ListenAddress 0.0.0.0
+AddressFamily any
+
+PermitRootLogin no
+PasswordAuthentication yes
+KbdInteractiveAuthentication no
+UsePAM no
+
+AllowUsers report
+
+X11Forwarding no
+AllowTcpForwarding no
+PermitTunnel no
+GatewayPorts no
+
+Subsystem sftp internal-sftp
