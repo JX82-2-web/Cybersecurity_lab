@@ -2,6 +2,7 @@
 *The entire new series will continue on my second GitHub account: https://github.com/JX82-2-web*
 
 ### lab_PHP2SHELL
++ after download execute to chmod +x entrypoint.sh
 
 Northstar Operations Platform — Docker Compose CTF lab.
 
