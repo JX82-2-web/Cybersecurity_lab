@@ -9,7 +9,7 @@ ___
 - [x] *Enumerazione api internal in `http://127.0.0.1:8081/api/internal/jobs`*
 
 
-<details><summar>✴️ Nmap Resuults (Click to expand)</summary>
+<details><summary>✴️ Nmap Resuults (Click to expand)</summary>
 
 ```lua
 ❯ nmap -p- -sS  --min-rate 5000 -vv -n -Pn 172.18.0.2
