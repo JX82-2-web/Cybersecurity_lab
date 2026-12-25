@@ -202,7 +202,7 @@ root
 ```
 </details>
 
-[WriteUp lab_PHP2SHELL demostration on my youtube channel](https://www.youtube.com/@jx82](https://www.youtube.com/watch?v=hY1AE50EC3U)
+[WriteUp lab_PHP2SHELL demostration on my youtube channell](https://www.youtube.com/watch?v=hY1AE50EC3U)
 
 [se il laboratorio ti e piaciuto lascia una stella nel repository](https://github.com/JX82-2-web/Cybersecurity_lab)
 
